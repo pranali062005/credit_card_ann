@@ -4,7 +4,7 @@ import numpy as np
 import streamlit as st
 from sklearn.feature_extraction.text import TfidfVectorizer
 
-MODEL_PATH = "ANNk.pkl"
+MODEL_PATH = "annk.pkl"
 
 st.set_page_config(
     page_title="Review Sentiment Predictor — ANNk",
